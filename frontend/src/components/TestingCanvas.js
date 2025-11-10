@@ -42,7 +42,6 @@ const TestingCanvas = () => {
   const {
     canvasDevices,
     setCanvasDevices,
-    presets,
     savePreset,
     addDeviceToCanvas,
     updateCanvasDevice,

@@ -1,6 +1,4 @@
-import React, { useContext } from "react";
 import { useDrag } from "react-dnd";
-import { AppContext } from "../context/AppContext";
 
 // Import your PNG icons
 import LightIcon from "../assets/images/light.png";
@@ -37,7 +35,6 @@ const DeviceItem = ({ type, name }) => {
 };
 
 const DeviceSidebar = () => {
-  const { loading } = useContext(AppContext);
 
   return (
     <div className="sidebar-section">
